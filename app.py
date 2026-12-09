@@ -10,7 +10,7 @@ st.write("Upload a grayscale surface strip (about 800 x 128). "
 
 st.markdown(
     """
-    <div style="background:#D6C9A7; border-left:6px solid #8BA49A; padding:12px 16px;
+    <div style="background:#f1f5f9; border-left:6px solid #2563eb; padding:12px 16px;
                 border-radius:8px; color:#24382F;">
       <b>🎨 Colour legend</b><br>
       🟥 = defect_a &nbsp;&nbsp; 🟩 = defect_b &nbsp;&nbsp; 🟦 = defect_c &nbsp;&nbsp; 🟧 = defect_d
