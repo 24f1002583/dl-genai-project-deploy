@@ -8,8 +8,16 @@ st.subheader("Industrial surface defect segmentation 🏭")
 st.write("Upload a grayscale surface strip (about 800 x 128). "
          "A single SegFormer-B3 model finds and outlines four defect types.")
 
-st.markdown("**🎨 Colour legend**")
-st.markdown("🟥 = defect_a  \n🟩 = defect_b  \n🟦 = defect_c  \n🟧 = defect_d")
+st.markdown(
+    """
+    <div style="background:#D2C49E; border-left:6px solid #8BA49A; padding:12px 16px;
+                border-radius:8px; color:#24382F;">
+      <b>🎨 Colour legend</b><br>
+      🟥 = defect_a &nbsp;&nbsp; 🟩 = defect_b &nbsp;&nbsp; 🟦 = defect_c &nbsp;&nbsp; 🟧 = defect_d
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 st.caption("Images are resized to 800 x 128. The first prediction can take a minute while the model loads.")
 
 @st.cache_resource
